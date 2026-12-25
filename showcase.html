@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0e111b">
+<meta name="description" content="Explore the NEXA-X CAD model in motion through a cinematic, scroll-driven product showcase.">
+<title>NEXA-X — In motion</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="cinema.css">
+</head>
+<body class="cinema-page">
+<a class="skip" href="#cinema">Skip to the showcase</a>
+<header class="site-header">
+  <div class="nav-shell motion-nav">
+    <a class="brand" href="index.html#home" aria-label="NEXA-X project home">NEXA<span>—</span>X<i></i></a>
+    <nav aria-label="Showcase navigation"><a href="index.html#design">Interactive CAD</a><a class="nav-pdf" href="index.html#home">Back to portfolio</a></nav>
+  </div>
+</header>
+<main id="cinema">
+  <section class="cinema-scroll" id="cinema-scroll" aria-label="Scroll-driven CAD showcase">
+    <div class="cinema-stage" id="cinema-stage">
+      <div class="cinema-glow" aria-hidden="true"></div>
+      <div class="cinema-grid" aria-hidden="true"></div>
+      <div class="cinema-stars" aria-hidden="true">
+        <i style="--x:12%;--y:24%;--d:0s"></i><i style="--x:86%;--y:15%;--d:1.1s"></i><i style="--x:62%;--y:11%;--d:2s"></i><i style="--x:89%;--y:70%;--d:2.8s"></i><i style="--x:30%;--y:79%;--d:.7s"></i><i style="--x:6%;--y:72%;--d:3s"></i><i style="--x:70%;--y:85%;--d:1.7s"></i><i style="--x:42%;--y:17%;--d:1.4s"></i>
+      </div>
+      <div class="cinema-topbar"><span><span class="pink-signal"></span> NEXA-X / In motion</span><span class="cinema-scroll-label">Scroll to explore</span></div>
+      <div class="cinema-copy" id="cinema-copy" data-side="left">
+        <p class="eyebrow"><span class="line"></span><span id="cinema-kicker">The concept</span></p>
+        <h1 id="cinema-title">Detecting<br><em>the unseen.</em></h1>
+        <p class="cinema-desc" id="cinema-desc">An autonomous household monitoring robot concept, brought to life through its real CAD geometry.</p>
+        <span class="cinema-detail" id="cinema-detail">Scroll to watch the form transform.</span>
+      </div>
+      <div class="cinema-product" id="cinema-product">
+        <div class="cinema-halo" aria-hidden="true"></div>
+        <div class="cinema-halo second" aria-hidden="true"></div>
+        <div class="cad-viewport cinema-viewport" id="cad-viewport" aria-label="Animated 3D model of NEXA-X">
+          <canvas id="cad-canvas" aria-label="Original NEXA-X CAD model in motion"></canvas>
+          <div id="cad-status" class="cad-loading" role="status">Loading original CAD geometry…</div>
+        </div>
+        <div class="cinema-model-caption" id="cinema-model-caption">Assembled exterior</div>
+      </div>
+      <div class="cinema-bottom">
+        <div class="cinema-progress-track" aria-hidden="true"><div id="cinema-progress"></div></div>
+        <div class="cinema-controls">
+          <div class="cinema-chapter-nav" role="group" aria-label="Jump to a showcase scene">
+            <button data-scene="0" aria-current="step" class="active"><span></span> Introduction</button>
+            <button data-scene="1"><span></span> Form</button>
+            <button data-scene="2"><span></span> Sensors</button>
+            <button data-scene="3"><span></span> Anatomy</button>
+            <button data-scene="4"><span></span> Reassembled</button>
+          </div>
+          <button class="cinema-next" id="cinema-next" aria-label="Next scene">Next scene <span class="down"></span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="cinema-end">
+    <div class="wrap">
+      <div><p class="eyebrow"><span class="line"></span> NEXA-X</p><h2>Explore at<br><em>your own pace.</em></h2><p>The live CAD explorer allows you to rotate, zoom and separate the existing CAD bodies and exterior panels while preserving the original design.</p><div class="hero-actions"><a href="index.html#design" class="button primary">Explore the 3D model</a><a href="index.html#home" class="button outline">Back to portfolio</a></div></div>
+      <img src="assets/NEXA-X-view-1.webp" alt="Original conceptual render of NEXA-X" loading="lazy">
+    </div>
+    <div class="wrap cinema-end-note">Design concept visualisation. The main housing remains intact because it is a single solid body in the supplied STEP file. The front and rear panel surfaces are included. Separation and colours are illustrative.</div>
+  </section>
+</main>
+<footer><div class="wrap footer-inner"><a class="brand" href="index.html#home">NEXA<span>—</span>X<i></i></a><p>Product design concept · 2026</p><p>Designed for exploration, not a commercial product.</p></div></footer>
+<script type="module" src="cad-viewer.js"></script>
+<script type="module" src="cinema.js"></script>
+</body>
+</html>
